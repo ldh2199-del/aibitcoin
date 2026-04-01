@@ -1,0 +1,12 @@
+python-dotenv
+anthropic
+pyupbit
+ta
+selenium
+webdriver-manager
+Pillow
+youtube-transcript-api
+streamlit
+plotly
+schedule
+pandas
